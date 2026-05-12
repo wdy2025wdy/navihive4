@@ -17,14 +17,14 @@
     "d1_databases": [
         {
             "binding": "DB",
-            "database_name": "navigation-dbb",
-            "database_id": "b766d33f-0c37-4e37-9909-6c1f0360ab87"
+            "database_name": "navigation-db",
+            "database_id": "e46c7f10-a22f-401c-ab8d-bc11ea431d3d"
         }
     ],
     "vars": {
         "AUTH_ENABLED": "true",
         "AUTH_USERNAME": "admin",
         "AUTH_PASSWORD": "$2a$10$ujqQtnSkerW1SfQhB8siKetDxkUwvD2xj.TwL44YzU4nK/7Qh9srS",
-        "AUTH_SECRET": "navihive"
+        "AUTH_SECRET": "3Oj6Mr"
     }
 }

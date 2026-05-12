@@ -24,7 +24,7 @@
     "vars": {
         "AUTH_ENABLED": "true",
         "AUTH_USERNAME": "admin",
-        "AUTH_PASSWORD": "$2a$10$ujqQtnSkerW1SfQhB8siKetDxkUwvD2xj.TwL44YzU4nK/7Qh9srS",
-        "AUTH_SECRET": "3Oj6Mr"
+        "AUTH_PASSWORD": "nihao123",
+        "AUTH_SECRET": "zfqdwHlrDlnSZjsSUxIOOEuKiQ0WeWtzFNgjMHJHyQ8="
     }
 }
